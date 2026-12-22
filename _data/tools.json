@@ -4617,4 +4617,13 @@
     "pricing": "Free",
     "url": "https://catsafecheck.com/tools/universal-lookup"
   }
+,
+  {
+    "category": "Social Media Tools",
+    "description": "Generate unique Instagram username ideas instantly in your browser, free with no signup needed.",
+    "featured": false,
+    "name": "Instagram Username Generator",
+    "pricing": "Free",
+    "url": "https://toolsbazaar.netlify.app/tools/instagram-username-generator/"
+  }
 ]
